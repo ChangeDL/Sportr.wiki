@@ -67,3 +67,33 @@
   * When I'm on the `/photos` `/photos/:photoid` `/users/:userid/photos` pages:
     * I can click "Delete" to permanently delete a Photos I have posted.
       * So that when I realize I shouldn't have publicly posted a photo, I can easily remove it.
+
+## Albums
+
+### Create an Album
+
+* As a logged-in user, I want to be able to upload a selection of photos to my page
+  * When I'm on the `/albums/new` page:
+    * I can create an album of photos I have uploaded to my page and group them together.
+      * So I can display my images from specific sporting adventures in a group for others to see all the photos I took at certain events.
+
+### View Albums
+
+* As a logged-in _or_ logged-out user, I want to be able to view albums made from sporting events by everyone on the site
+  * When I'm on the `/users/:userid/albums` page:
+    * I can view the sporting event albums made by users
+      * So I can see and interact with the amazing collection of shots taken by others during sporting events
+
+### Edit Albums 
+
+* As a logged-in, I want to be able to edit the details and photos posted in my albums in case I have made a typo or added a photo from a different event in the wrong album.
+  * When I'm on the `/albums/:albumid/edit-details` page:
+    * I can click "Edit" to make permanent changes to Album Details and Photos that I have posted
+      * So that I can fix any errors I made when creating the album
+
+### Deleting Albums
+
+* As a logged-in user, I want to be able to delete one of my Albums by clicking a Delete button associated with the Album anywhere that Album appears.
+  * When I'm on the `/users/:userid/albums` pages:
+    * I can click "Delete" to permanently delete an Album I have created.
+      * So that when I realize I shouldn't have created an Album for an event I can easily remove it.
