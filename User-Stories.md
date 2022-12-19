@@ -42,16 +42,28 @@
 
 ### Upload Photos
 
-* As a logged in user, I want to be able to upload a selection of photos to my page
+* As a logged-in user, I want to be able to upload a selection of photos to my page
   * When I'm on `/photos/upload` page:
     * I can upload a photo(s) from my hard drive to add to my profile.
       * So I can display my images from my sporting adventures for others to see and enjoy or feel inspired by.
 
 ### View Photos
 
-* As a logged in _or_ logged out user, I want to be able to view photos posted about sports by everyone on the site
+* As a logged-in _or_ logged-out user, I want to be able to view photos posted about sports by everyone on the site
   * When I'm on the `/photos` page:
     * I can view the sports photos taken and uploaded by users
       * So I can see and interact with the amazing shots taken by others during sporting events
 
+### Edit Photo Details
 
+* As a logged-in, I want to be able to edit the details of my photos posted about sports in case I have made a typo or posted misinformation about the event the photo is from.
+  * When I'm on the `/photos/:photoid/edit-details` page:
+    * I can click "Edit" to make permanent changes to Photo Details that I have posted
+      * So that I can fix any errors I made when uploading the photo
+
+### Deleting Photos
+
+* As a logged-in user, I want to be able to delete one of my photos by clicking a Delete button associated with the Photo anywhere that Photo appears.
+  * When I'm on the `/photos` `/photos/:photoid` `/users/:userid/photos` pages:
+    * I can click "Delete" to permanently delete a Photos I have posted.
+      * So that when I realize I shouldn't have publicly posted a photo, I can easily remove it.
