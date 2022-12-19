@@ -42,9 +42,16 @@
 
 ### Upload Photos
 
-* As a logged in _or_ logged out user, I want to be able to upload a selection of photos to my page
+* As a logged in user, I want to be able to upload a selection of photos to my page
   * When I'm on `/photos/upload` page:
     * I can upload a photo(s) from my hard drive to add to my profile.
-    * So I can display my images from my sporting adventures for others to see and enjoy or feel inspired by.
+      * So I can display my images from my sporting adventures for others to see and enjoy or feel inspired by.
+
+### View Photos
+
+* As a logged in _or_ logged out user, I want to be able to view photos posted about sports by everyone on the site
+  * When I'm on the `/photos` page:
+    * I can view the sports photos taken and uploaded by users
+      * So I can see and interact with the amazing shots taken by others during sporting events
 
 
