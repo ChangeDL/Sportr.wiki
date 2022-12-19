@@ -37,3 +37,14 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
+
+## Photos
+
+### Upload Photos
+
+* As a logged in _or_ logged out user, I want to be able to upload a selection of photos to my page
+ * When I'm on `/photos/upload` page:
+  * I can upload a photo(s) from my hard drive to add to my profile.
+   * So I can display my images from my sporting adventures for others to see and enjoy or feel inspired by.
+
+
