@@ -43,9 +43,9 @@
 ### Upload Photos
 
 * As a logged-in user, I want to be able to upload a selection of photos to my page
-  * When I'm on `/photos/upload` page:
+  * When I'm on the `/photos/upload` page:
     * I can upload a photo(s) from my hard drive to add to my profile.
-      * So I can display my images from my sporting adventures for others to see and enjoy or feel inspired by.
+      * So I can display my images from the sporting events that I attended for others to see and enjoy or feel inspired by.
 
 ### View Photos
 
@@ -65,7 +65,7 @@
 
 * As a logged-in user, I want to be able to delete one of my photos by clicking a Delete button associated with the Photo anywhere that Photo appears.
   * When I'm on the `/photos` `/photos/:photoid` `/users/:userid/photos` pages:
-    * I can click "Delete" to permanently delete a Photos I have posted.
+    * I can click "Delete" to permanently delete Photos I have posted.
       * So that when I realize I shouldn't have publicly posted a photo, I can easily remove it.
 
 ## Albums
