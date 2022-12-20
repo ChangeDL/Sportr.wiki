@@ -6,3 +6,5 @@
 * [Features](https://github.com/ChangeDL/Sportr/wiki/Features)
 
 * [User Stories](https://github.com/ChangeDL/Sportr/wiki/User-Stories)
+
+* [Wireframes](https://github.com/ChangeDL/Sportr/wiki/Wireframes)
