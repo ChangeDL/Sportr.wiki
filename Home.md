@@ -1,3 +1,8 @@
-Welcome to the Sportr wiki!
+# Welcome to the Sportr wiki!
 
-[Database Schema](https://github.com/ChangeDL/Sportr/wiki/DATABASE-Schema)
+## Wiki Links
+* [Database Schema](https://github.com/ChangeDL/Sportr/wiki/DATABASE-Schema)
+
+* [Features](https://github.com/ChangeDL/Sportr/wiki/Features)
+
+* [User Stories](https://github.com/ChangeDL/Sportr/wiki/User-Stories)
