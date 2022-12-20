@@ -75,7 +75,7 @@
 * As a logged-in user, I want to be able to group a selection of photos on my page into an album
   * When I'm on the `/albums/new` page:
     * I can create an album of photos I have uploaded to my page and group them together. 
-      (Photos can be added to more then one album of users choosing)
+      **Photos can be added to more then one album of users choosing**
       * So I can display my images from specific sporting adventures in a group for others to see all the photos I took at certain events.
 
 ### View Albums
@@ -96,5 +96,5 @@
 
 * As a logged-in user, I want to be able to delete one of my Albums by clicking a Delete button associated with the Album anywhere that Album appears.
   * When I'm on the `/users/:userid/albums` pages:
-    * I can click "Delete" to permanently delete an Album I have created, but not the photos in them.
+    * I can click "Delete" to permanently delete an Album I have created, **but not the photos in them.**
       * So that when I realize I shouldn't have created an Album for an event I can easily remove it.
