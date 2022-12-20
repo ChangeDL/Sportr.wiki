@@ -1,3 +1,4 @@
 # Current Schema for First 2 Features
 
-![SchemaForSportr](https://user-images.githubusercontent.com/108757380/208547682-be2b2fac-d7ea-48f1-a768-716983fbe40a.png)
+
+![SportrDatabaseSchema2nd](https://user-images.githubusercontent.com/108757380/208709447-415e8765-706f-4f3c-98b1-4b3509053cce.png)
