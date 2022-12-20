@@ -38,3 +38,8 @@
 * Logged-in users can follow another user
 * Logged-in users can unfollow a user they wish to not follow anymore
 * All users can view who is being followed by selected user
+
+# Bonus Feature
+
+## 8. AWS
+* Logged-in users will be able to use AWS to upload files from their system to the site for viewing
