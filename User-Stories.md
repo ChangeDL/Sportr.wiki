@@ -128,3 +128,33 @@
   * When I'm on the '/photos/:photoId/edit' form:
     * I can click on the "Tags" input field and delete tags I no longer want to be associated with my image
       * So when I view the image details it will no longer have the tags I don't desire to be there attached to it as well as have the associated tags connected to it and clickable
+
+## Comments
+
+### Create Comments
+ 
+* As a logged-in user, I want to be able to add comments to an image when viewing it.
+  * When I'm on the '/photos/:photoId' pages:
+    * I can click on the "Comments" Textarea and submit a comment on the image I am viewing
+      * So when I see an image I want to leave my opinion on I can.
+
+### Read Comments
+
+* As a logged-in or logged-out user, I want to be able to see comments left on the image I am currently viewing.
+  * When I'm on the '/photos/:photoId' pages:
+    * I can see  all the comments created for the image I am seeing
+      * So when I can see other opinions as well as mine if I have left any
+
+### Update Comments
+
+* As a logged-in user, I want to be able to edit a comment I have left
+  * When I'm on the '/photos/:photoId' pages:
+    * I can edit any of the comments I have created on the image I am seeing
+      * So in the scenario I have a typo or misworded my comment I can adjust it to say my true opinion
+
+### Delete Comments
+
+* As a logged-in user, I want to be able to delete a comment I have left
+  * When I'm on the '/photos/:photoId' pages:
+    * I can delete any of the comments I have created on the image I am seeing
+      * So in the scenario I changed my mind about something I had said, I can remove it from the image I am on.
