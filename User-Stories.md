@@ -98,3 +98,33 @@
   * When I'm on the `/users/:userid/albums` pages:
     * I can click "Delete" to permanently delete an Album I have created, **but not the photos in them.**
       * So that when I realize I shouldn't have created an Album for an event I can easily remove it.
+
+## Tags
+
+### Create Tags
+
+* As a logged-in user, I want to be able to add tags to my images when uploading them as well as after uploading.
+  * When I'm on the '/photos/upload', and '/photos/:photoId/edit' forms:
+    * I can click on the "Tags" input field and add tags in the format of (Example,Tag,Format)
+      * So when I view the image details it will have the associated tags connected to it and clickable
+
+### View Tags
+
+* As a logged-in or logged-out user, I want to be able to view the tags on an image and see related images with the same tag.
+  * When I'm on the '/photos/:photoId' pages:
+    * I can click on a tag that is on the image and be redirected to a page with all images with the same tag
+      * So when I want to see other related images to the same tag, they're easy to access at my disposal.
+
+### Update Tags
+
+* As a logged-in user, I want to be able to edit tags on my images after they have been uploaded.
+  * When I'm on the '/photos/:photoId/edit' form:
+    * I can click on the "Tags" input field and edit the tags currently input and adjust them to my new liking in the format of (Example,Tag,Format)
+      * So when I view the image details it will have the corrected associated tags connected to it and clickable
+
+### Delete Tags
+
+* As a logged-in user, I want to be able to remove tags from my images after uploading them.
+  * When I'm on the '/photos/:photoId/edit' form:
+    * I can click on the "Tags" input field and delete tags I no longer want to be associated with my image
+      * So when I view the image details it will no longer have the tags I don't desire to be there attached to it as well as have the associated tags connected to it and clickable
